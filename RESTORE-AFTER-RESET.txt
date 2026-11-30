@@ -1,0 +1,34 @@
+RESTORE AFTER REINSTALLING WINDOWS
+
+Install Git with Git LFS, and authenticate to your private GitHub repository.
+Run git lfs install on the reinstalled PC, clone this repository, then run git lfs pull.
+On Windows use a short destination (such as C:/Projects), and use
+ git -c core.longpaths=true clone <the repository URL>
+ git -c core.longpaths=true lfs pull
+Foundation recovery copies contain long paths. Use the same temporary Git option
+when checking out those paths; no existing global Git settings were changed here.
+GitHub stores source and selected recovery assets, not installed dependencies.
+Do not replace or delete your old PC data until you have checked the recovered files.
+
+Credentials, real .env files, encryption keys, account/session/paper-trading databases,
+private application backups, dependencies and most build caches are NOT included.
+Recreate environments and supply credentials locally; never commit real secrets.
+Existing Stratum conversations/accounts/provider credentials require a SEPARATE secure
+backup of the original SQLite database AND its original master.key/ENCRYPTION_KEY.
+Those private files remain on the original PC and are not protected by this upload.
+
+recovery/original-history.bundle preserves the original local Git history, including
+registered detached working-copy heads. It does not contain uncommitted files.
+The repository root and recovery/working-copies preserve selected working files.
+To inspect the old history separately: git clone recovery/original-history.bundle ../original-history
+The bundle does not restore the original linked-worktree directory layout automatically.
+Secret scans were limited checks, not a guarantee that every possible secret is absent.
+recovery/file-manifest.json lists hashes of the selected staged payload.
+
+Install Python, Node.js, Ollama and the appropriate NVIDIA drivers if using a GPU.
+Backend: create a virtual environment and install backend/requirements.txt.
+Follow the existing README for the FastAPI backend and Next.js frontend commands.
+Inside frontend run npm ci, then npm run dev (or the documented production build).
+Re-pull Ollama llama3.2:1b and richardyoung/qwythos-9b-abliterated:Q4_K_M.
+Model availability is external and has not been guaranteed by this backup.
+Existing GitHub history is retained; this is an additive recovery update.

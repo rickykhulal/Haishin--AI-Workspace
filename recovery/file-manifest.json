@@ -1,0 +1,506 @@
+{
+  "repository": "Haishin--AI-Workspace",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 476,
+      "sha256": "16e33eb884215c8d2bb2a40d003c389ead11562723a67048a0671d259f5f72d7"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 84,
+      "sha256": "0f4b3362ac1b3f0e90bc9d5a300dddb365d5673b39ebef03d271905f0a6ec91b"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 566,
+      "sha256": "9b05f1a916f5a92b74cc41fb600492d42d15e905833b56c850627780e6a2d51e"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 679,
+      "sha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7409,
+      "sha256": "6dbb0de1bbec378b9eec447efde57ebe0aeffcf27d360e8c45f04ef5c8428747"
+    },
+    {
+      "path": "RESTORE-AFTER-RESET.txt",
+      "bytes": 2376,
+      "sha256": "8e09f57ae6f5703935307e038e083988c57b5a310e965cefcb5e6a686712bb3c"
+    },
+    {
+      "path": "backend/.env.example",
+      "bytes": 606,
+      "sha256": "66cf8d09c47d54db3a53e0a6a66645956b751fcda8fa5c7597437091affac94a"
+    },
+    {
+      "path": "backend/README.md",
+      "bytes": 2512,
+      "sha256": "3a73cd872a4102771e581d2bff1256c750d472ea23a60d5867ba24459bb327b9"
+    },
+    {
+      "path": "backend/__init__.py",
+      "bytes": 25,
+      "sha256": "618ba0b3a0a029a4f8108014907630ea2f21309af93c6b1dc753faa3c40ef3ae"
+    },
+    {
+      "path": "backend/app/__init__.py",
+      "bytes": 72,
+      "sha256": "6152f7e996622c4cd47e7f3b7b645bcafe29714e4a420aa5345cc671f88a2aad"
+    },
+    {
+      "path": "backend/app/config.py",
+      "bytes": 2181,
+      "sha256": "e17a8cfb00f533cf40c6cf3e1c7e0ba79f2508a7348359f3e565b8b454ff6822"
+    },
+    {
+      "path": "backend/app/main.py",
+      "bytes": 18037,
+      "sha256": "abf409baf293399375de4eabde957302408ba4c680bc987dc880d1c0aec93260"
+    },
+    {
+      "path": "backend/app/ollama_adapter.py",
+      "bytes": 20180,
+      "sha256": "08ca9736da86c5a7019cbea0b8e8507f04f82a75a5d1087c7459146e1b68c123"
+    },
+    {
+      "path": "backend/app/schemas.py",
+      "bytes": 5156,
+      "sha256": "ce5a67fc22cecab699c28edc738ad143d88b385fcfb00826900f4a11d80df0a5"
+    },
+    {
+      "path": "backend/app/system_resources.py",
+      "bytes": 4965,
+      "sha256": "32955e4ad227b8d89a9fd4b4e8f3d2e088c856a667c2e50f166aedf99a7f9d10"
+    },
+    {
+      "path": "backend/benchmarks/__init__.py",
+      "bytes": 65,
+      "sha256": "8d8a56dd0b6fce60f683d3c6297334eb74bad51c48d672e4017f06b01559e7cc"
+    },
+    {
+      "path": "backend/benchmarks/evaluator.py",
+      "bytes": 11466,
+      "sha256": "fde89ba57e9287532b86f2d3a49ae62891a50c75fd827a1789ff07c6e4ebfbd4"
+    },
+    {
+      "path": "backend/benchmarks/prompts.py",
+      "bytes": 8450,
+      "sha256": "41e8b64275b0fe31aacbf958fe76730c21fb207734618e0ad20b481f0ae1b62c"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_20261016_090658.json",
+      "bytes": 14682,
+      "sha256": "5d858389bf1a28220d9fe3017b374cc9b5ec68e54e884fa21ed0df3a782596c7"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_20261016_090658.md",
+      "bytes": 3435,
+      "sha256": "3660bc356a60bcb57d103660cd6c43e0063866613a9b149ca68332c755361d02"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_20261016_091008.json",
+      "bytes": 14130,
+      "sha256": "8b35a8830ff7b159d1e94bb1a297aa488013df738c47125de1ecc3359bcaa26d"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_20261016_091008.md",
+      "bytes": 3432,
+      "sha256": "cabfe7e377bbfad5acb1e05e5c7429cefce0d35594da811d0563f347cf2b2d5a"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_smoke_20261016_090609.json",
+      "bytes": 1884,
+      "sha256": "c6aabf32c05abf2af53a960655b38043ebcb4ddb80c7b1104df8c836ffe63d4b"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_smoke_20261016_090609.md",
+      "bytes": 1103,
+      "sha256": "0c7d4f95f8a3f9a4b45428b365e4578def6a57a3307eb678fff414f63104b3be"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_smoke_20261016_090646.json",
+      "bytes": 1916,
+      "sha256": "7a9f38f58d523a3e8e01ea4da80138dbc1a6304187c3970c262044fe061b71dd"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_smoke_20261016_090646.md",
+      "bytes": 1155,
+      "sha256": "4c2cf3d1971a134b5d5e146b393177656be5819cf0e8d6504b7d8a9d21b4e29c"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_smoke_20261016_090955.json",
+      "bytes": 1917,
+      "sha256": "eff98ee4b9f8a4cecf66b3954f777a1fe96789152701cbb541ef540c269f3979"
+    },
+    {
+      "path": "backend/benchmarks/results/bench_smoke_20261016_090955.md",
+      "bytes": 1156,
+      "sha256": "7bf3d0f101163437fda73182b1d94e21890afd6b7ddfb795bf69f89acf63d6c3"
+    },
+    {
+      "path": "backend/benchmarks/results/haishin-v0.5-stability-report.md",
+      "bytes": 11718,
+      "sha256": "02e16ccdfb6d91f8d706073c2948b8852abbec76b51d728ad8126cc40ed49388"
+    },
+    {
+      "path": "backend/benchmarks/results/haishin-v0.6-release-readiness-report.md",
+      "bytes": 7578,
+      "sha256": "2b8afe5f7b3a93ec3e14fccab0d6951b4dcd31962845e9ee52cdcb14ee5f2ad9"
+    },
+    {
+      "path": "backend/benchmarks/results/latest.json",
+      "bytes": 14130,
+      "sha256": "8b35a8830ff7b159d1e94bb1a297aa488013df738c47125de1ecc3359bcaa26d"
+    },
+    {
+      "path": "backend/benchmarks/results/latest.md",
+      "bytes": 3432,
+      "sha256": "cabfe7e377bbfad5acb1e05e5c7429cefce0d35594da811d0563f347cf2b2d5a"
+    },
+    {
+      "path": "backend/benchmarks/runner.py",
+      "bytes": 11751,
+      "sha256": "122aad5daadb3cc4acaeef590a73dd7788187092326663edb49360864b9414a6"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "bytes": 112,
+      "sha256": "750e35943156a5e78e0b2e7d6010cab10422aecdedc94980c0ca0a6d38832278"
+    },
+    {
+      "path": "backend/tests/__init__.py",
+      "bytes": 24,
+      "sha256": "7ed79a9eefc57d07c6b8e965c7fe3ccb0d6671ecd87f9167ce8da95764191272"
+    },
+    {
+      "path": "backend/tests/__pycache__/__init__.cpython-314.pyc",
+      "bytes": 146,
+      "sha256": "8e92b1903e73a560907ad8e65749dae10aec1d86ae6e70ac9dac45c9df61f9bf"
+    },
+    {
+      "path": "backend/tests/__pycache__/test_api.cpython-314-pytest-9.1.1.pyc",
+      "bytes": 53661,
+      "sha256": "42ce6563a2f1cd87732bcc16f04b366339292a239d5aaf4f49c5e9b7e7f1e4f7"
+    },
+    {
+      "path": "backend/tests/test_api.py",
+      "bytes": 13056,
+      "sha256": "4f792d9b99d7a13b64f29d45617cbc50e12d4134a24be62b4a14ac55fa797f99"
+    },
+    {
+      "path": "backend/tests/test_dual_models.py",
+      "bytes": 7211,
+      "sha256": "d1dbf5809174db110e10249ec109f831be1b7fec4c1e9e0943d029366ab7a4af"
+    },
+    {
+      "path": "backend/tests/test_v04_intelligence.py",
+      "bytes": 6536,
+      "sha256": "4bd5528d167585722c63f7158570d18c86ebcd65291c0e7e1009dc01452788a1"
+    },
+    {
+      "path": "backend/tests/test_v05_stability.py",
+      "bytes": 11295,
+      "sha256": "68069eceb3f7b21b95a37bba847f84742d8e70dd7d5dbade4dff197cfbaa4ebb"
+    },
+    {
+      "path": "backend/tests/test_v06_release.py",
+      "bytes": 3920,
+      "sha256": "8fff94eeb32de8bef7ea81f51cf3e5144a81dd3863bd9ab752135082723e7901"
+    },
+    {
+      "path": "backend/tests/test_v07_intelligence.py",
+      "bytes": 5676,
+      "sha256": "95837cba91908137b749f86fd8742f4997ab9254f43356c3490763df50db0e07"
+    },
+    {
+      "path": "backend/tests/test_v08_features.py",
+      "bytes": 6884,
+      "sha256": "98400b95f85bcf680f95fb2dfd9dfee301627b67e89a5b64930e357342bd778c"
+    },
+    {
+      "path": "conftest.py",
+      "bytes": 29,
+      "sha256": "b0955db0980d3a378f3066761649c13449d4de920c62122c75fd86da77fce929"
+    },
+    {
+      "path": "docs/HAISHIN_V0.6_RELEASE_CHECKLIST.md",
+      "bytes": 3400,
+      "sha256": "14689e59efbfd8e14b8b832561b123bd4f05f2af92c1ebf9228d7cc37dacff9d"
+    },
+    {
+      "path": "docs/HAISHIN_V0.6_RELEASE_READINESS.md",
+      "bytes": 6213,
+      "sha256": "144f85c4fdf4b562ce7f5f00a88603dad5c3bc4704e8e32810ac8d3244bf7670"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "bytes": 465,
+      "sha256": "870f1adccecf3051cbcd9fd307cef51d7633cf510979c181a81f4b1797273493"
+    },
+    {
+      "path": "next-env.d.ts",
+      "bytes": 288,
+      "sha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b"
+    },
+    {
+      "path": "next.config.ts",
+      "bytes": 318,
+      "sha256": "17145a9822ec351b92b8a5f8d3a709a531c8690ed92d397a4405ae084ea9acc7"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 294274,
+      "sha256": "18249fb5eca7141c1073adb3ba428b5a3da3bf3144765091b41675e903513cca"
+    },
+    {
+      "path": "package.json",
+      "bytes": 713,
+      "sha256": "f1193ba2100402c2e857b9e41e73cf13cba9ee3d9ececb486b97b609f4b8ace0"
+    },
+    {
+      "path": "public/file.svg",
+      "bytes": 391,
+      "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4"
+    },
+    {
+      "path": "public/globe.svg",
+      "bytes": 1035,
+      "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf"
+    },
+    {
+      "path": "public/next.svg",
+      "bytes": 1375,
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc"
+    },
+    {
+      "path": "public/vercel.svg",
+      "bytes": 128,
+      "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4"
+    },
+    {
+      "path": "public/window.svg",
+      "bytes": 385,
+      "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1"
+    },
+    {
+      "path": "pytest.ini",
+      "bytes": 50,
+      "sha256": "e0bbcf64d678d30dbcd7ca490b03209f89c14960df4a1802a48a1a38b094fbb6"
+    },
+    {
+      "path": "recovery/original-history.bundle",
+      "bytes": 246529,
+      "sha256": "8f8b005bad9fdeb503c233300b3cee95f4db889e644fbaa10643bcba880ce748"
+    },
+    {
+      "path": "scratch/test_backend_large.py",
+      "bytes": 412,
+      "sha256": "20417b15f3b4cba2d44796a28cf023b38f90d707418d5a3b993db33bcea15575"
+    },
+    {
+      "path": "scratch/test_backend_request.py",
+      "bytes": 396,
+      "sha256": "f31df9f53abedeac97edcfd8c4bf6a95e2b24c36553370aa527b0cf8082eee4e"
+    },
+    {
+      "path": "scratch/test_models.py",
+      "bytes": 1266,
+      "sha256": "d65158aa8fc758ba99edff141aa297df18c499fbfa7dc1981c594fae354aba70"
+    },
+    {
+      "path": "scratch/test_stream_large.py",
+      "bytes": 1004,
+      "sha256": "e10db8f81e7e95023d36f2a21c8e86939f876fb859c0fce66a4bfaf59fcab6c5"
+    },
+    {
+      "path": "src/app/favicon.ico",
+      "bytes": 15086,
+      "sha256": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4"
+    },
+    {
+      "path": "src/app/globals.css",
+      "bytes": 1997,
+      "sha256": "47c96a3b22ab76835a057cdfbc315c1af1d164c12f86baed5da7346d25aee482"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "bytes": 892,
+      "sha256": "47cf4c6cbe6167f09132b4529a741022258a3b10c4b0ef0065391a914e73af10"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "bytes": 121,
+      "sha256": "d40df7ca3a0190d8a56981e07676a300fd32612149a7c80339e90c130c7283f1"
+    },
+    {
+      "path": "src/components/chat/chat-view.tsx",
+      "bytes": 1162,
+      "sha256": "74668a1d81c74b2c3b62dabd18e34548c3a8d85277013df4e2162418b4cbb9cd"
+    },
+    {
+      "path": "src/components/chat/markdown-renderer.tsx",
+      "bytes": 3092,
+      "sha256": "f7cc4ad1d370b84eac7b28f92749fcc16a20ee29e1f59e935836b49ee5177188"
+    },
+    {
+      "path": "src/components/chat/message-actions.tsx",
+      "bytes": 2230,
+      "sha256": "93f5b294bc3de1c250add8729564788a1a920c843d5ef1881be16cc284bcf378"
+    },
+    {
+      "path": "src/components/chat/message-bubble.tsx",
+      "bytes": 5008,
+      "sha256": "d3b3389b0050845a460c91af6818553b96483ca96b5f12b724c8c27a3cee657b"
+    },
+    {
+      "path": "src/components/chat/message-list.tsx",
+      "bytes": 1291,
+      "sha256": "6658879cb9938d79abde60ba4acaeb54062cd91c8c53cfda8db00a729ad8cdfb"
+    },
+    {
+      "path": "src/components/chat/prompt-composer.tsx",
+      "bytes": 4601,
+      "sha256": "c8833095687f44719f13ab0a94f866393b616300cfa107aef7462910ed77e112"
+    },
+    {
+      "path": "src/components/chat/welcome-screen.tsx",
+      "bytes": 3189,
+      "sha256": "c108492c0f81544b6f4a7621be609457a3fc687f6e34f9f901a023b20b6ee3f1"
+    },
+    {
+      "path": "src/components/layout/app-shell.tsx",
+      "bytes": 4430,
+      "sha256": "72ded0f6f368c9a0ed41d5a1a7e3e77184f213599755230e15b243bb01b266a3"
+    },
+    {
+      "path": "src/components/layout/brand-mark.tsx",
+      "bytes": 853,
+      "sha256": "3c9b033af8abc4f19f04e36a5cef68aadcc11bc5a7f3c013153e8262fe8358a8"
+    },
+    {
+      "path": "src/components/layout/conversation-list.tsx",
+      "bytes": 2816,
+      "sha256": "5346bd2daf68b6dcc3a842b433a6441b46811e6db28a87f63f47437619a0e764"
+    },
+    {
+      "path": "src/components/layout/settings-dialog.tsx",
+      "bytes": 4092,
+      "sha256": "8f3fd015b1bfcde4a8e7677b4d153e941aa460f9162bba1a84604605143bdd8b"
+    },
+    {
+      "path": "src/components/layout/sidebar.tsx",
+      "bytes": 3711,
+      "sha256": "b8008a4f78573bac419afd6b6bf7b825df77077cea8db0968731d4a3fb5ac6c4"
+    },
+    {
+      "path": "src/components/layout/top-bar.tsx",
+      "bytes": 2324,
+      "sha256": "ac204d9e60f421797a5bc91b220d89144b04ceec98dd87b510bfc051d566ae1c"
+    },
+    {
+      "path": "src/components/model/model-selector.tsx",
+      "bytes": 13270,
+      "sha256": "e0cae59c3c111c8e08ccc678632ba95a14727f32340e2bc2b4309ccfcb8655ed"
+    },
+    {
+      "path": "src/components/performance/performance-dashboard.tsx",
+      "bytes": 33911,
+      "sha256": "ec8e0a5feb98e97ae4354bb13b6f5c8320cabb21c95c1efda1a6b34e08065afb"
+    },
+    {
+      "path": "src/components/ui/confirm-dialog.tsx",
+      "bytes": 2520,
+      "sha256": "51bdf7d611bcd11c8b6bb75ae5334b05094ec926ca942170bdd69dc3bc5b46ab"
+    },
+    {
+      "path": "src/components/ui/toast.tsx",
+      "bytes": 2479,
+      "sha256": "5f2618e62b93fa9e46d76437c4befd7d6575a706230100a15698a3d4c7e694e5"
+    },
+    {
+      "path": "src/features/conversations/models.ts",
+      "bytes": 2824,
+      "sha256": "6bcafcf09c4df5311381448dc0f37f69c50eed0d6288fc2dac9601aed708a3ba"
+    },
+    {
+      "path": "src/features/conversations/state.ts",
+      "bytes": 20598,
+      "sha256": "84743e5b4d41d284057ad7a78cb81a423ec970316a6d12950d504f238636f452"
+    },
+    {
+      "path": "src/features/conversations/types.ts",
+      "bytes": 975,
+      "sha256": "e807d365c4278fd5042c7b3186e4bb92d1bd218024ac3a7a0e197decadd1e603"
+    },
+    {
+      "path": "src/lib/demo-responder.ts",
+      "bytes": 2930,
+      "sha256": "c890b97ffda330094de0bbc9862b4fcd392599e8362ceff7709bb243ba857b27"
+    },
+    {
+      "path": "src/lib/local-api.ts",
+      "bytes": 13834,
+      "sha256": "ff5051cf463e340e9423b8872069c3ade1c1a47c90a9473c0fbc23f8b3e7ba4a"
+    },
+    {
+      "path": "src/lib/storage.ts",
+      "bytes": 5309,
+      "sha256": "a010ba21cb1f7917d300c3961d0bf769b98a7162a10b5640c46768a72a56ef1c"
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "bytes": 1269,
+      "sha256": "7a421b044c76de93c774dd4f1d6e7d85edd5aa22f4b4aaeb55650ba2ba9656d2"
+    },
+    {
+      "path": "tests/demo-responder.test.ts",
+      "bytes": 1442,
+      "sha256": "e1d154934f5edc9c5535083c4221939dd9700d71a4ac6feb7591abd4b20b1f0e"
+    },
+    {
+      "path": "tests/dual-models.test.ts",
+      "bytes": 5153,
+      "sha256": "260ec026298778dca96bd3dd455086089ca2ff7fa6c43e539c01d322febbce9d"
+    },
+    {
+      "path": "tests/intelligence.test.ts",
+      "bytes": 4173,
+      "sha256": "5978d748e211989ac79994df0aa62b72fe57468db2bc55cf42d53629a9ac5dea"
+    },
+    {
+      "path": "tests/local-api.test.ts",
+      "bytes": 2020,
+      "sha256": "87466dda3b734bc48da8679e332d319c378cfe1845b9efb95b2ef306634f3f25"
+    },
+    {
+      "path": "tests/models.test.ts",
+      "bytes": 2371,
+      "sha256": "37c46e57f6ce294b77d57ff76beb55db890b281a10dd410f3a6a6a7504cd41cb"
+    },
+    {
+      "path": "tests/stability.test.ts",
+      "bytes": 16228,
+      "sha256": "a3dd369e98ab8f8c24e397a0223e3203715b16c1c006d8f9d24e7c4ddc3c1f7f"
+    },
+    {
+      "path": "tests/storage.test.ts",
+      "bytes": 4013,
+      "sha256": "cdb8658f2d3e8db985f530cab0c2fc0d42b9760cb3dec0d1f256586506a7fd20"
+    },
+    {
+      "path": "tests/utils.test.ts",
+      "bytes": 1159,
+      "sha256": "52c190314ba4b26668891a93cf9300ae59e8e5d266168cd833d967ddd00e7d62"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 710,
+      "sha256": "b53b3180947a68a9d69521b5185b2081afc33658acfbf91fa154f7456fcf74f6"
+    }
+  ],
+  "excluded": "See RESTORE-AFTER-RESET.txt. Manifest excludes itself and .git."
+}
